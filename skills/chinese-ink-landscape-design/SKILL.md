@@ -3,7 +3,7 @@ name: chinese-ink-landscape-design
 description: Use when translating an approved brief or reference into the visual composition and layer plan of a Chinese ink or ink-and-color landscape.
 metadata:
   version: 0.1.1
-  status: draft
+  status: validated
   source: authored-in-Tagomas/My-skills
   maintainer: Tagomas
   last_reviewed: 2026-12-08
@@ -74,6 +74,10 @@ Return these fields in order:
 - [Visual Asset Pipeline](../visual-asset-pipeline/SKILL.md) turns the plane plan into deliverable files and a manifest.
 - [MengTo Ink landscape reveal](../mengto-ink/animate-ink-landscapes/SKILL.md) and [ink-on-scroll](../mengto-ink/paint-ink-on-scroll/SKILL.md) are focused reveal techniques, not substitutes for the full scene composition.
 - Three.js, GLSL, and GSAP Skills own rendering and motion implementation when available.
+
+## Validation record
+
+- 2026-12-08: acceptance scenario exercised in a guided review; all eight fields, approved accent roles, four visual planes, bridge/water relationship, section continuity, proposal labeling, and separation from motion mechanics passed. This validates the scene-brief guidance, not a rendered scene.
 
 ## Sources and maintenance
 
