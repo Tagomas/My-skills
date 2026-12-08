@@ -1,17 +1,40 @@
 # My Skills
 
-A curated collection of design and animation skill instructions for personal website work.
+A curated collection of upstream agent skills and clearly labeled project-authored guides for personal website design and implementation.
 
-## Skills
+## Design and review skills
 
-- [Taste](skills/taste-skill/SKILL.md) — broad visual direction and craft
-- [Frontend Design](skills/frontend-design/SKILL.md) — distinctive web UI design guidance
-- [GSAP Core](skills/gsap-core/SKILL.md) — GSAP animation fundamentals
-- [Impeccable](skills/impeccable/SKILL.md) — UI refinement workflow
-- [MotionSites Web Builder](skills/motionsites-web-builder/SKILL.md) — cinematic web build workflow
+- [UI UX Pro Max](skills/ui-ux-pro-max/SKILL.md) — upstream Skill from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill). **This repo stores the instruction file only**; its searchable dataset and Python scripts must be installed separately as described in [UPSTREAM.md](skills/ui-ux-pro-max/UPSTREAM.md).
+- [Taste](skills/taste-skill/SKILL.md) — upstream Taste Skill, already present.
+- [Impeccable](skills/impeccable/SKILL.md) — upstream Impeccable Skill, already present.
+- [Frontend Design](skills/frontend-design/SKILL.md) — existing frontend design guidance.
+- [Penpot workflow](skills/penpot/SKILL.md) — local guide for using Penpot designs and prototypes.
+- [shadcn/ui](skills/shadcn-ui/SKILL.md) — upstream Skill from [shadcn-ui/ui](https://github.com/shadcn-ui/ui); see [scope note](skills/shadcn-ui/UPSTREAM.md).
+- [Tailwind CSS](skills/tailwind-css/SKILL.md) — local guide for Tailwind projects.
+- [Radix UI](skills/radix-ui/SKILL.md) — local guide for accessible React primitives.
+- [Lucide](skills/lucide/SKILL.md) — local guide for consistent icons.
+- [Magic UI](skills/magic-ui/SKILL.md) — upstream Skill from [magicuidesign/magicui](https://github.com/magicuidesign/magicui); see [scope note](skills/magic-ui/UPSTREAM.md).
 
-Each skill is preserved with its upstream source link and applicable license. This repository is public; upstream media and examples are not included.
+## Motion and interaction
 
-## Ink effects from MengTo/Skills
+- [Emil Kowalski Skills](skills/emil-kowalski/README.md) — 12 upstream Skills from [emilkowalski/skills](https://github.com/emilkowalski/skills), including animation, review, performance, Sonner, and prototyping.
+- [Motion](skills/motion/SKILL.md) — local guide for the Motion animation library.
+- [GSAP Core](skills/gsap-core/SKILL.md) — existing GSAP guidance.
+- [MotionSites Web Builder](skills/motionsites-web-builder/SKILL.md) — existing web building workflow.
+- [Floating UI](skills/floating-ui/SKILL.md) — local guide for popover and tooltip positioning.
+- [Sonner](skills/emil-kowalski/ask-sonner/SKILL.md) — upstream Sonner Skill from Emil Kowalski's collection.
+- [dnd kit](skills/dnd-kit/SKILL.md) — local guide for drag-and-drop interactions.
 
-Four MIT-licensed techniques curated for this site are documented under [`skills/mengto-ink/`](skills/mengto-ink/README.md): animated ink landscape reveal, painting ink on scroll, ink reveal on hover, and photo grid ripples. Upstream demos are linked but not copied.
+## Visualization and browser tools
+
+- [Recharts](skills/recharts/SKILL.md) — local guide for React charts.
+- [Storybook](skills/storybook/SKILL.md) — local guide for isolated component previews.
+- [Playwright CLI](skills/playwright-cli/SKILL.md) — upstream Skill from [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli); see [scope note](skills/playwright-cli/UPSTREAM.md).
+
+## Existing ink techniques
+
+Four MIT-licensed techniques curated from MengTo/Skills are documented under [skills/mengto-ink/](skills/mengto-ink/README.md): animated ink landscape reveal, painting ink on scroll, ink reveal on hover, and photo grid ripples. Upstream demos are linked but not copied.
+
+## Provenance
+
+Files copied from upstream Skill repositories retain their original content and source links. Guides for Penpot, Tailwind CSS, Radix UI, Lucide, Motion, Floating UI, dnd kit, Recharts and Storybook are authored in this repository; those upstream projects are tools or libraries, not agent Skills. No third-party library source code is vendored here.
