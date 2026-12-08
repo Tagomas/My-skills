@@ -2,11 +2,11 @@
 name: art-direction
 description: Use when a project needs one coherent visual decision system, especially when references or specialist Skills suggest conflicting styles.
 metadata:
-  version: 0.1.2
-  status: validated
-  source: authored-in-Tagomas/My-skills
-  maintainer: Tagomas
-  last_reviewed: 2026-12-08
+  version: "0.1.3"
+  status: "validated"
+  source: "authored-in-Tagomas/My-skills"
+  maintainer: "Tagomas"
+  last_reviewed: "2026-12-08"
 ---
 
 # Art Direction
