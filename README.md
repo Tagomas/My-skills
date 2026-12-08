@@ -71,7 +71,7 @@ See [the catalog](CATALOG.md) for acceptance evidence and scope, [the workflow](
 
 ## Batch 4: browser QA and workflow
 
-- [Playwright Visual QA](skills/playwright-visual-qa/SKILL.md) — reproducible visual, interaction, reduced-motion, and browser evidence checks; validated for guided planning/review only. No project browser run was performed.
-- Website Build Workflow remains planned and is not available until its Skill is built and reviewed.
+- [Playwright Visual QA](skills/playwright-visual-qa/SKILL.md) — reproducible visual, interaction, reduced-motion, and browser evidence checks; validated for guided QA planning/review only. No project browser run was performed.
+- [Website Build Workflow](skills/website-build-workflow/SKILL.md) — routes the shared project stages, narrow specialist handoffs, evidence statuses, and approval gates; validated for guided planning/handoff only. No website project or runtime was tested.
 
-See [the catalog](CATALOG.md) for validation evidence and [the changelog](CHANGELOG.md) for this batch's progress.
+Both Skills passed individual guided cases and self-checks. See [the catalog](CATALOG.md) for validation evidence and [the changelog](CHANGELOG.md) for the batch record.
