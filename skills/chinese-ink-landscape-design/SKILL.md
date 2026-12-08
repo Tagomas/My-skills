@@ -2,7 +2,7 @@
 name: chinese-ink-landscape-design
 description: Use when translating an approved brief or reference into the visual composition and layer plan of a Chinese ink or ink-and-color landscape.
 metadata:
-  version: 0.1.0
+  version: 0.1.1
   status: draft
   source: authored-in-Tagomas/My-skills
   maintainer: Tagomas
@@ -29,6 +29,19 @@ Do not use for generic East Asian decoration, historical attribution, or motion 
 
 **Outputs:** a scene brief; composition map with focal and quiet zones; tonal/color roles; visual motif and exclusion list; ordered visual planes; asset handoff notes; source and uncertainty notes.
 
+## Required scene-brief output
+
+Return these fields in order:
+
+1. **Brief requirements:** requested facts and their source; do not recast low-saturation color as monochrome.
+2. **Composition map:** view/horizon, entry point, focal relationship, quiet/text-safe zones, and wide/narrow crop notes. Use normalized coordinates or a diagram when dimensions are available; mark them Open otherwise.
+3. **Palette roles:** paper, ink values, and each approved accent role; identify missing values as Open and unapproved additions as Proposed.
+4. **Visual planes:** ordered depth planes with the forms they contain and why they need separation.
+5. **Continuity:** the painted form, wash, or spatial cue that connects to the next section.
+6. **Living qualities (visual description only):** describe the appearance of mist, water, foliage, birds, or leaves if requested. Do not prescribe duration, speed, loop, trigger, keyframes, shader, or scroll mapping.
+7. **Proposed details and exclusions:** distinguish recommendations from explicit requirements and list stock motifs intentionally excluded.
+8. **Handoff and sources:** asset questions for Visual Asset Pipeline, behavior questions for motion/engineering Skills, reference links, rights status, and uncertainties.
+
 ## Procedure
 
 1. **Read the lead direction first.** Keep its palette, mood, contrast, and whitespace. Do not re-open already approved art decisions.
@@ -51,9 +64,9 @@ Do not use for generic East Asian decoration, historical attribution, or motion 
 
 ## Acceptance case
 
-**Scenario:** Design a hero and transition for the approved direction: warm paper; ink black, gray and gray-brown; restrained blue-green and pale ochre; layered distant mountains, mist, lake, bridge, rockery and bamboo/pine; generous calm space; continuous site sections.
+**Scenario:** Design a hero and transition for the approved direction: warm paper; ink black, gray and gray-brown; restrained blue-green and pale ochre; layered distant mountains, mist, lake, a bridge positioned beside the water, rockery and bamboo/pine; generous calm space; continuous site sections. The scene should feel alive, but motion implementation belongs to other Skills.
 
-**Pass:** Deliver a composition map with at least three depth planes, a protected title/text area, visible low-saturation color roles, a planned bridge/water focal relation, and a transition that carries a painted form or wash into the next section. Keep animation mechanics out of the visual brief and identify any details not present in the reference as recommendations.
+**Pass:** Deliver all eight required scene-brief fields. Show at least three depth planes; preserve a title/text-safe area; name every approved low-saturation color role; state the bridge/water relation; carry a painted form or wash into the next section; describe desired natural appearance without timing, speed, loop or trigger; label details absent from the brief as Proposed.
 
 ## Relationship to existing Skills
 
@@ -68,6 +81,6 @@ Do not use for generic East Asian decoration, historical attribution, or motion 
 - Format: [Agent Skills specification](https://agentskills.io/specification).
 - Visual reference notes: Smithsonian National Museum of Asian Art records describe, for example, foreground brushwork contrasted with diffuse layered washes in the Li-Guo tradition, and blank water/atmosphere used as visual space in specific works. These are examples, not universal rules: [Clearing autumn skies](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1916.538/) and [Seeking a line of poetry by a spring stream](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1989.3/).
 - License: no repository-wide license is declared; no reuse license is granted by this file. Do not reuse reference images without checking their rights.
-- Version: 0.1.0. Increment for material changes to the visual handoff contract.
+- Version: 0.1.1. The scene-brief output contract was clarified after an application review; increment for material changes to the visual handoff contract.
 - Maintainer: Tagomas. Reviewed: 2026-12-08.
 - Dependencies: none. Sources support example descriptions; they do not validate artistic quality.
