@@ -4,7 +4,7 @@ This file is the repository index and quality contract. It distinguishes portabl
 
 ## Current inventory
 
-The repository currently contains 38 `SKILL.md` files, based on the tree audit and second-batch additions on 2026-12-08.
+The repository currently contains 39 `SKILL.md` files, based on the tree audit and the first Batch 3 addition on 2026-12-08.
 
 ### Design and visual guidance
 
@@ -26,6 +26,10 @@ The repository currently contains 38 `SKILL.md` files, based on the tree audit a
 - [MengTo Ink](skills/mengto-ink/README.md) — four focused techniques: [landscape reveal](skills/mengto-ink/animate-ink-landscapes/SKILL.md), [ink on scroll](skills/mengto-ink/paint-ink-on-scroll/SKILL.md), [hover reveal](skills/mengto-ink/reveal-ink-on-hover/SKILL.md), [photo-grid ripples](skills/mengto-ink/create-photo-grid-ripples/SKILL.md).
 - [Emil Kowalski collection](skills/emil-kowalski/README.md) — its directory currently enumerates 13 Skills: `animate-expo`, `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `ask-sonner`, `emil-design-eng`, `find-animation-opportunities`, `improve-animations`, `pick-ui-library`, `prototype`, `review-animations`, and `write-swift`. The root README's older count says 12; that existing text is preserved pending a separately approved correction.
 
+### Scene engineering and rendering
+
+- [Three.js Scene Engineering](skills/threejs-scene-engineering/SKILL.md) — scene graph, spatial camera, depth, renderer lifecycle, visibility, and adaptive quality; **validated 0.1.0** for guided planning/review only. No project runtime or device performance test was run.
+
 ### Asset production
 
 - [Visual Asset Pipeline](skills/visual-asset-pipeline/SKILL.md) — visual asset manifest, crops, provenance, and validation handoff; **partially validated 0.1.1** with a planning-only case. Actual exports, browser decoding, and rights checks remain unverified because no assets or target runtime were supplied.
@@ -38,11 +42,10 @@ The repository README retains the existing provenance and license notes. A libra
 
 ## Approved capability roadmap
 
-The first three approved entries are now delivered in Batch 2. The remaining entries below are planned and are not yet present or callable:
+The first three approved entries are delivered in Batch 2. Three.js Scene Engineering is delivered in Batch 3 and validated for guided planning/review only. The remaining entries below are planned and are not yet present or callable:
 
 | Batch | Planned entry | Exclusive responsibility |
 |---|---|---|
-| 3 | `threejs-scene-engineering` | Spatial scene graph, camera, depth, renderer, lifecycle, adaptive quality |
 | 3 | `webgl-glsl-shader` | GPU materials, shader effects, and shader-specific performance constraints |
 | 3 | `gsap-cinematic-motion` | Execute animation timelines and camera motion using GSAP |
 | 3 | `scroll-driven-storytelling` | Define narrative beats and map scroll progress to scene stages |
@@ -69,6 +72,14 @@ Validation used fresh-context guided application cases after a no-guidance basel
 | Visual Asset Pipeline 0.1.1 | Expected a manifest and layer plan while leaving missing viewports, displacement, formats, and rights open; unmeasured rendering checks must stay Unverified. The guided output did so. | **Partially validated** for planning and manifest guidance. Actual assets, crop/export, alpha, browser, and rights checks were unavailable and remain Unverified. |
 
 Scenario iterations tightened the output contracts: Art Direction now separates approved palette from unapproved composition/type; Chinese Ink Landscape Design now separates visual qualities from animation mechanics. These revisions are reflected in the listed Skill versions.
+
+## Batch 3 validation record — in progress
+
+Validation used a fresh-context no-guidance baseline followed by the same guided application case. Results assess architecture-planning/review guidance; they do not claim that a Three.js scene was implemented or runtime-tested.
+
+| Skill | Expected vs observed | Result and limit |
+|---|---|---|
+| Three.js Scene Engineering 0.1.0 | Expected named spatial layers, real camera travel rather than image scaling, parallax/occlusion/reveal checks, separate camera and ambient owners, one time/render lifecycle, resource ownership, visibility/recovery, reduced-motion, context loss, mobile fallback, and measured-device performance criteria. The guided plan included these; missing devices and thresholds stayed Open. | **Validated** for guided planning/review only. No project code, browser, device, or GPU performance was tested; project-version API compatibility and runtime behavior remain Unverified. |
 
 ## Portable Skill contract
 
