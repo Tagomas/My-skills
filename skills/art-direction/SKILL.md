@@ -2,7 +2,7 @@
 name: art-direction
 description: Use when a project needs one coherent visual decision system, especially when references or specialist Skills suggest conflicting styles.
 metadata:
-  version: 0.1.1
+  version: 0.1.2
   status: draft
   source: authored-in-Tagomas/My-skills
   maintainer: Tagomas
@@ -64,9 +64,9 @@ Do not omit fields because information is missing; mark the field Open or Propos
 
 ## Acceptance case
 
-**Scenario:** A personal site needs a refined Chinese ink landscape. Earlier notes mention strict monochrome; the current approved brief specifies warm paper, ink black/gray/brown, with restrained blue-green and pale ochre. Taste, UI UX Pro Max, and Frontend Design are available.
+**Scenario:** A personal site needs a refined Chinese ink landscape. Earlier notes asked for strict monochrome. The current approved brief fixes the palette roles as warm paper, ink black, gray and gray-brown, with restrained blue-green and pale ochre. The overall composition and type choices still need art-direction approval. Taste, UI UX Pro Max, and Frontend Design are available.
 
-**Pass:** Return all eight fields in the output contract. Treat the current approved palette as binding; name Art Direction as decision owner; assign the three existing Skills narrow review roles; preserve open space and legibility; keep unapproved choices labeled Proposed; include reduced-motion, keyboard/focus, contrast, and responsive checks. Do not emit competing palettes or claim that implementation is complete.
+**Pass:** Return all eight fields in the output contract. Treat the approved palette roles as fixed, name Art Direction as decision owner, assign the three existing Skills narrow review roles, preserve open space and legibility, and label composition/type additions as Proposed until approved. Include reduced-motion, keyboard/focus, contrast, and responsive checks. Do not emit competing palettes or claim that implementation is complete.
 
 ## Relationship to existing Skills
 
@@ -80,6 +80,6 @@ Do not omit fields because information is missing; mark the field Open or Propos
 - Source: authored in Tagomas/My-skills; no upstream text copied.
 - Format: [Agent Skills specification](https://agentskills.io/specification).
 - License: no repository-wide license is declared; no reuse license is granted by this file.
-- Version: 0.1.1. The output contract was clarified after a scenario review; increment the minor number for backward-compatible decision-process changes and major version for breaking output/authority changes.
+- Version: 0.1.1. The output contract and scenario precedence were clarified after scenario reviews; increment the minor number for backward-compatible decision-process changes and major version for breaking output/authority changes.
 - Maintainer: Tagomas. Reviewed: 2026-12-08.
 - Dependencies: none. Browser validation is required for a website implementation, but no browser package is bundled or installed by this Skill.
