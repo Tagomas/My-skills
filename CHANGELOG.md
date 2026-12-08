@@ -21,7 +21,7 @@ This log records approved changes to the capability center. Existing upstream Sk
 
 - Added portable Art Direction, Chinese Ink Landscape Design, and Visual Asset Pipeline Skills; existing upstream Skills were not changed.
 - Added acceptance exercises, output contracts, and responsibility boundaries; updated the catalog with validation evidence and statuses.
-- Art Direction 0.1.2 and Chinese Ink Landscape Design 0.1.1 passed guided scenario review. Visual Asset Pipeline 0.1.0 is partially validated for planning; no source assets, target render runtime, or rights records were available to verify production exports.
+- Art Direction 0.1.3 and Chinese Ink Landscape Design 0.1.2 are validated for guided direction/scene-brief scenarios. Visual Asset Pipeline 0.1.1 is partially validated for planning only; actual asset export, alpha, crop, browser, and rights checks remain Unverified because no assets, target runtime, or rights documents were supplied.
 - No website code or dependencies were changed.
 
 
