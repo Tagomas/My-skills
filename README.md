@@ -65,3 +65,4 @@ See [the catalog](CATALOG.md) for acceptance evidence and scope, [the workflow](
 
 - [Three.js Scene Engineering](skills/threejs-scene-engineering/SKILL.md) — scene graph, spatial camera, depth, renderer lifecycle, and adaptive quality; validated for guided planning/review only. Runtime, browser, and device performance remain unverified.
 - [WebGL / GLSL Shader](skills/webgl-glsl-shader/SKILL.md) — custom materials/effects, shader compatibility, precision, and GPU cost; validated for guided planning/review only. Compilation and profiling remain unverified.
+- [GSAP Cinematic Motion](skills/gsap-cinematic-motion/SKILL.md) — ScrollTrigger timeline execution, camera-progress handoff, reduced motion, refresh, and cleanup; validated for guided planning/review only. Runtime behavior remains unverified.
