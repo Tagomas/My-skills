@@ -2,7 +2,7 @@
 name: art-direction
 description: Use when a project needs one coherent visual decision system, especially when references or specialist Skills suggest conflicting styles.
 metadata:
-  version: 0.1.0
+  version: 0.1.1
   status: draft
   source: authored-in-Tagomas/My-skills
   maintainer: Tagomas
@@ -29,6 +29,21 @@ Do not use to choose a library, author a scene graph, prescribe shader code, or 
 
 **Outputs:** one lead direction with rationale; a short decision record separating fixed constraints from adjustable proposals; palette and type roles; composition/layout principles; motion tone; accessibility checks; named roles for supporting Skills.
 
+## Required output contract
+
+Return a direction sheet with these fields, in order:
+
+1. **Status and authority:** approved / proposal; user or project decision that governs; named visual decision owner.
+2. **Core impression and principles:** one sentence and 3–5 specific principles.
+3. **Palette:** 4–6 named roles, each grounded in a brief constraint or explicitly marked as proposed; avoid arbitrary hex values.
+4. **Type:** title/body/navigation roles and readability conditions.
+5. **Composition:** layout, negative space, image continuity, and the detail that makes this project specific.
+6. **Motion tone:** what may move, what stays steady, and reduced-motion alternative; no implementation code.
+7. **Supporting Skills:** one narrow responsibility each, or state that none are needed.
+8. **Checks and open decisions:** contrast, keyboard/focus, responsive and touch checks; unresolved conflicts and approval needed.
+
+Do not omit fields because information is missing; mark the field Open or Proposed.
+
 ## Procedure
 
 1. **Establish precedence.** Follow, in order: latest explicit user decision; approved project profile; accepted visual design; reference material; specialist Skill defaults. Record conflicts and resolve them by this order. Ask only when a decision changes the approved goal or cannot be inferred safely.
@@ -49,9 +64,9 @@ Do not use to choose a library, author a scene graph, prescribe shader code, or 
 
 ## Acceptance case
 
-**Scenario:** A personal site needs a refined colored Chinese ink landscape. Earlier notes mention monochrome ink; the latest approved brief asks for warm paper, ink black/gray/brown, and restrained blue-green and ochre accents. Taste, UI UX Pro Max, and Frontend Design are available.
+**Scenario:** A personal site needs a refined Chinese ink landscape. Earlier notes mention strict monochrome; the current approved brief specifies warm paper, ink black/gray/brown, with restrained blue-green and pale ochre. Taste, UI UX Pro Max, and Frontend Design are available.
 
-**Pass:** Record the latest approved color direction as binding; specify one coherent system and one lead authority; assign Taste/UI UX Pro Max/Frontend Design only limited review roles; preserve open space and legibility; mark any unapproved choice as a proposal. Do not emit three competing palettes or claim that implementation is complete.
+**Pass:** Return all eight fields in the output contract. Treat the current approved palette as binding; name Art Direction as decision owner; assign the three existing Skills narrow review roles; preserve open space and legibility; keep unapproved choices labeled Proposed; include reduced-motion, keyboard/focus, contrast, and responsive checks. Do not emit competing palettes or claim that implementation is complete.
 
 ## Relationship to existing Skills
 
@@ -65,6 +80,6 @@ Do not use to choose a library, author a scene graph, prescribe shader code, or 
 - Source: authored in Tagomas/My-skills; no upstream text copied.
 - Format: [Agent Skills specification](https://agentskills.io/specification).
 - License: no repository-wide license is declared; no reuse license is granted by this file.
-- Version: 0.1.0. Change the minor number for backward-compatible decision-process changes and major version for breaking output/authority changes.
+- Version: 0.1.1. The output contract was clarified after a scenario review; increment the minor number for backward-compatible decision-process changes and major version for breaking output/authority changes.
 - Maintainer: Tagomas. Reviewed: 2026-12-08.
 - Dependencies: none. Browser validation is required for a website implementation, but no browser package is bundled or installed by this Skill.
