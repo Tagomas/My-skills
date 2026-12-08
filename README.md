@@ -67,3 +67,11 @@ See [the catalog](CATALOG.md) for acceptance evidence and scope, [the workflow](
 - [WebGL / GLSL Shader](skills/webgl-glsl-shader/SKILL.md) — custom materials/effects, shader compatibility, precision, and GPU cost; validated for guided planning/review only. Compilation and profiling remain unverified.
 - [GSAP Cinematic Motion](skills/gsap-cinematic-motion/SKILL.md) — ScrollTrigger timeline execution, camera-progress handoff, reduced motion, refresh, and cleanup; validated for guided planning/review only. Runtime behavior remains unverified.
 - [Scroll-driven Storytelling](skills/scroll-driven-storytelling/SKILL.md) — narrative stages, progress mapping, reversible states, and accessible direct navigation; validated for guided planning/review only. Final stages and browser behavior remain unverified.
+
+
+## Batch 4: browser QA and workflow
+
+- [Playwright Visual QA](skills/playwright-visual-qa/SKILL.md) — reproducible visual, interaction, reduced-motion, and browser evidence checks; validated for guided planning/review only. No project browser run was performed.
+- Website Build Workflow remains planned and is not available until its Skill is built and reviewed.
+
+See [the catalog](CATALOG.md) for validation evidence and [the changelog](CHANGELOG.md) for this batch's progress.
