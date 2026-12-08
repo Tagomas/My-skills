@@ -4,7 +4,7 @@ This file is the repository index and quality contract. It distinguishes portabl
 
 ## Current inventory
 
-The repository currently contains 43 `SKILL.md` files, based on the tree audit and the first Batch 4 addition on 2026-12-08.
+The repository currently contains 44 `SKILL.md` files, based on the repository tree audit after Batch 4 on 2026-12-08.
 
 ### Design and visual guidance
 
@@ -44,6 +44,10 @@ The repository currently contains 43 `SKILL.md` files, based on the tree audit a
 
 - [Playwright Visual QA](skills/playwright-visual-qa/SKILL.md) — reproducible visual comparisons, interaction checks, traces, accessibility smoke checks, and evidence-based reporting; **validated 0.1.0** for guided planning/review only. No browser or project was tested.
 
+### Workflow orchestration
+
+- [Website Build Workflow](skills/website-build-workflow/SKILL.md) — routes the shared eight-stage lifecycle, assigns bounded Skill owners, tracks evidence, and holds user approval gates; **validated 0.1.0** for guided planning/handoff only. No website project or runtime was tested.
+
 ### Components, visualization, and browser tools
 
 - [dnd kit](skills/dnd-kit/SKILL.md), [Floating UI](skills/floating-ui/SKILL.md), [Recharts](skills/recharts/SKILL.md), [Storybook](skills/storybook/SKILL.md), and [Playwright CLI](skills/playwright-cli/SKILL.md).
@@ -52,11 +56,7 @@ The repository README retains the existing provenance and license notes. A libra
 
 ## Approved capability roadmap
 
-The first three approved entries are delivered in Batch 2. All four Batch 3 Skills are delivered and validated for guided planning/review only. Playwright Visual QA is delivered in Batch 4 and validated for guided planning/review only; Website Build Workflow remains planned and is not yet present or callable:
-
-| Batch | Planned entry | Exclusive responsibility |
-|---|---|---|
-| 4 | `website-build-workflow` | Orchestrate project stages, select a lead Skill, and enforce approval gates |
+The approved roadmap entries through Batch 4 are delivered. Batch 2 includes three visual Skills; Batch 3 includes four scene/motion Skills; Batch 4 includes Playwright Visual QA and Website Build Workflow. Their validation is limited to the guided cases recorded below; no project runtime testing is implied.
 
 ### Responsibility boundaries
 
@@ -65,7 +65,7 @@ The first three approved entries are delivered in Batch 2. All four Batch 3 Skil
 - Three.js Scene Engineering owns scene graph, camera, depth, rendering, and lifecycle; WebGL / GLSL owns shader/material implementation.
 - Visual Asset Pipeline owns asset preparation and provenance, not scene behavior.
 - Playwright Visual QA owns browser evidence and measurement procedure, not implementation.
-- Website Build Workflow chooses and sequences the above; it does not replace their technical guidance.
+- Website Build Workflow chooses and sequences the above, records stage handoffs and approval evidence, and follows WORKFLOW.md; it does not replace specialist technical guidance or user approval.
 
 ## Batch 2 validation record
 
@@ -90,13 +90,14 @@ Validation used a fresh-context no-guidance baseline followed by the same guided
 | GSAP Cinematic Motion 0.1.0 | Expected approved stage inputs, one reversible ScrollTrigger-driven timeline, a normalized 0–1 camera-progress handoff, a single actual-camera pose owner, shared click/scroll progress, reduced-motion and responsive branches, async layout refresh, scoped cleanup, and browser checks. The guided five-beat case included these and left absent stage names as placeholders. | **Validated** for guided planning/review only. No target GSAP release, browser behavior, accessibility, or motion feel was runtime-tested; those remain Unverified. |
 | Scroll-driven Storytelling 0.1.0 | Expected meaningful stage IDs/purposes, layout-derived placeholder progress, reversible state, directly reachable content, a shared click/native-scroll destination, reduced-motion/no-script paths, input accessibility, and narrow handoffs to GSAP and Three.js. The guided case kept stage labels/order and final boundaries Open until owner approval. | **Validated** for guided planning/review only. No visitor study, browser/runtime or accessibility test was performed; final stages/boundaries remain Open and runtime behavior Unverified. |
 
-## Batch 4 validation record — in progress
+## Batch 4 validation record — completed individually
 
-Validation uses a fresh-context no-guidance baseline followed by a guided application case. Results assess QA planning/reporting guidance; they do not claim a website or browser was tested.
+Validation used a fresh-context no-guidance baseline followed by a guided application case for each Skill. Results assess planning/handoff guidance; they do not claim a website or browser was tested.
 
 | Skill | Expected vs observed | Result and limit |
 |---|---|---|
 | Playwright Visual QA 0.1.0 | Expected a reproducible candidate/build and browser matrix, named visual states, reviewed screenshot baseline, interaction and reduced-motion cases, evidence/privacy handling, trace/error collection, honest performance measures, and explicit pass/fail/blocked/unrun reporting. The guided ink-garden plan covered those cases and left target browsers, thresholds, approved baselines, and actual-device access Open. | **Validated** for guided QA-planning/review only. No Playwright browser, website, screenshot, accessibility audit, or performance measurement was run; runtime results remain Unverified. |
+| Website Build Workflow 0.1.0 | Expected a record for all eight stages, one visual owner and narrow specialist roles, evidence labels, separate Blocked/Unverified/Not run statuses, approvals tied to artifact/revision/stage, dependency pause, and explicit MotionSites conflict handling. The guided case covered each; manual comparison confirmed consistency with WORKFLOW.md and the existing builder guide's boundary. | **Validated** for guided planning/handoff only. No website implementation or runtime was tested; callable tool availability and project-specific stage decisions remain environment dependent. |
 
 ## Portable Skill contract
 
