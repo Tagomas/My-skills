@@ -50,3 +50,12 @@ This repository is the reusable AI capability center. Website repositories are e
 - [Changelog](CHANGELOG.md) — approved capability-center changes.
 
 The new capability roadmap is delivered in approved batches. Planned Skills are not available until their files exist and pass the catalog acceptance checklist. See the official [Agent Skills specification](https://agentskills.io/specification) for the portable Skill format.
+
+
+## Batch 2: visual capability Skills
+
+- [Art Direction](skills/art-direction/SKILL.md) — one visual decision owner; validated for direction-setting guidance.
+- [Chinese Ink Landscape Design](skills/chinese-ink-landscape-design/SKILL.md) — composition, ink-and-color roles, and scene-visual handoff; validated for scene briefs.
+- [Visual Asset Pipeline](skills/visual-asset-pipeline/SKILL.md) — assets, manifest, provenance, and validation; partially validated for planning. Asset exports and runtime checks remain unverified without project assets and a target runtime.
+
+See [the catalog](CATALOG.md) for acceptance evidence and scope, [the workflow](WORKFLOW.md) for stage gates, and [the changelog](CHANGELOG.md) for this batch's record.
