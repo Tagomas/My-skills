@@ -38,3 +38,15 @@ Four MIT-licensed techniques curated from MengTo/Skills are documented under [sk
 ## Provenance
 
 Files copied from upstream Skill repositories retain their original content and source links. Guides for Penpot, Tailwind CSS, Radix UI, Lucide, Motion, Floating UI, dnd kit, Recharts and Storybook are authored in this repository; those upstream projects are tools or libraries, not agent Skills. No third-party library source code is vendored here.
+
+
+## Capability center workflow
+
+This repository is the reusable AI capability center. Website repositories are execution projects and do not own shared Skills.
+
+- [Repository guidance](AGENTS.md) — portability, scope, provenance, and evidence rules.
+- [Website workflow](WORKFLOW.md) — stage inputs, outputs, acceptance checks, and human approval gates.
+- [Skill catalog](CATALOG.md) — current inventory, roadmap, boundaries, acceptance checklist, and versions.
+- [Changelog](CHANGELOG.md) — approved capability-center changes.
+
+The new capability roadmap is delivered in approved batches. Planned Skills are not available until their files exist and pass the catalog acceptance checklist. See the official [Agent Skills specification](https://agentskills.io/specification) for the portable Skill format.
