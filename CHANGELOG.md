@@ -35,7 +35,7 @@ This log records approved changes to the capability center. Existing upstream Sk
 
 - Added Three.js Scene Engineering 0.1.0 and passed a fresh-context baseline/guided planning case; catalog status is validated for planning/review guidance only.
 - Official Three.js and MDN documentation was reviewed on 2026-12-08. This is documentation verification, not runtime/API compatibility verification against a specific project version.
-- No Three.js project implementation, browser/device test, GPU measurement, or dependency installation was performed. Other Batch 3 Skills remain pending.
+- No Three.js project implementation, browser/device test, GPU measurement, or dependency installation was performed; the remaining Batch 3 Skills were validated separately.
 
 
 - Added WebGL / GLSL Shader 0.1.0 and passed a guided shader-planning case after tightening precision checks. Catalog status is validated for planning/review only.
@@ -45,7 +45,7 @@ This log records approved changes to the capability center. Existing upstream Sk
 
 - Added GSAP Cinematic Motion 0.1.0 and passed a guided five-beat planning case; catalog status is validated for planning/review only.
 - GSAP official Timeline, ScrollTrigger, matchMedia, and context documentation was reviewed on 2026-12-08. Documentation review does not prove runtime compatibility with an unspecified GSAP version.
-- No project timeline, browser test, or dependency installation was performed. Scroll-driven Storytelling remains pending.
+- No project timeline, browser test, or dependency installation was performed; Scroll-driven Storytelling was validated separately.
 
 
 - Added Scroll-driven Storytelling 0.1.0 and passed a guided five-stage planning case; catalog status is validated for planning/review only. Candidate stage titles and layout boundaries remain Open pending owner/content approval.
