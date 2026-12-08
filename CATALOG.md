@@ -79,8 +79,8 @@ Validation used a fresh-context no-guidance baseline followed by the same guided
 
 | Skill | Expected vs observed | Result and limit |
 |---|---|---|
-| WebGL / GLSL Shader 0.1.0 | Expected one effect per surface, target backend/version, UV/mask/texture and alpha inputs, uniforms with units/owners, compatible syntax/precision, compile/context-loss/fallback checks, and measured-device limits. The guided mist/lake plan included these after precision review; missing project versions/devices stayed Open. | **Validated** for guided planning/review only. Neither shader was compiled, rendered, or GPU-profiled; actual output and compatibility remain Unverified. |
 | Three.js Scene Engineering 0.1.0 | Expected named spatial layers, real camera travel rather than image scaling, parallax/occlusion/reveal checks, separate camera and ambient owners, one time/render lifecycle, resource ownership, visibility/recovery, reduced-motion, context loss, mobile fallback, and measured-device performance criteria. The guided plan included these; missing devices and thresholds stayed Open. | **Validated** for guided planning/review only. No project code, browser, device, or GPU performance was tested; project-version API compatibility and runtime behavior remain Unverified. |
+| WebGL / GLSL Shader 0.1.0 | Expected one effect per surface, target backend/version, UV/mask/texture and alpha inputs, uniforms with units/owners, compatible syntax/precision, compile/context-loss/fallback checks, and measured-device limits. The guided mist/lake plan included these after precision review; missing project versions/devices stayed Open. | **Validated** for guided planning/review only. Neither shader was compiled, rendered, or GPU-profiled; actual output and compatibility remain Unverified. |
 
 ## Portable Skill contract
 
