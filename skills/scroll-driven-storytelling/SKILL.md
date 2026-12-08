@@ -3,7 +3,7 @@ name: scroll-driven-storytelling
 description: Use when a website needs a scroll narrative, staged content reveal, chapter progression, or a clear mapping from page scroll and direct navigation to story beats.
 metadata:
   version: "0.1.0"
-  status: "draft"
+  status: "validated"
   source: "authored-in-Tagomas/My-skills"
   maintainer: "Tagomas"
   last_reviewed: "2026-12-08"
@@ -107,6 +107,12 @@ These sources support the accessibility guidance only. The narrative map itself 
 - The handoff to GSAP is limited to stage IDs/progress semantics; the scene handoff does not prescribe camera poses or shader code.
 - The plan distinguishes accessibility-source guidance from user/runtime evidence; no browser or user test is claimed unless it happened.
 
+## Validation record
+
+A no-guidance baseline proposed five progressive reveals and kept the page content in normal document flow, but did not fully specify stage contracts, progress boundaries, reversible state, or the implementation handoff. Applying this guide to the same personal ink-garden journey produced five clearly marked proposed stages, each with a narrative purpose and placeholder progress interval. The plan deferred final order and boundaries until the real content inventory and layout are approved, derived state from normalized progress for reverse scrolling, retained direct section anchors and a shared native-scroll destination for the enter link, and provided a stable reduced-motion/no-script route. GSAP receives only approved stage IDs and progress semantics; Three.js receives spatial constraints, not camera instructions.
+
+**Result:** Pass for guided narrative-planning/review. Final stage names/order and layout boundaries remain Open; no visitors, browser, or runtime were tested, so those outcomes remain Unverified.
+
 ## Relationships and handoffs
 
 - **Art Direction** is the visual decision authority; this Skill contributes story order and visitor comprehension only.
@@ -122,4 +128,4 @@ These sources support the accessibility guidance only. The narrative map itself 
 - **Scripts/assets/network:** none included. Source links require network access when consulted.
 - **Origin and license:** Original guidance authored for Tagomas/My-skills; no upstream prose or code copied. The repository has no declared license for this file; no reuse license is granted by this file.
 - **Official sources reviewed 2026-12-08:** [W3C Understanding WCAG 2.3.3: Animation from Interactions (Level AAA)](https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions), [MDN media queries for accessibility](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility).
-- **Version:** 0.1.0. **Status:** draft pending guided-case and second-pass validation. **Maintainer:** Tagomas.
+- **Version:** 0.1.0. **Status:** validated for guided narrative-planning/review only; no visitor study or browser runtime test was run. **Maintainer:** Tagomas.
