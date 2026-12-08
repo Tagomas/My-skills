@@ -2,11 +2,11 @@
 name: chinese-ink-landscape-design
 description: Use when translating an approved brief or reference into the visual composition and layer plan of a Chinese ink or ink-and-color landscape.
 metadata:
-  version: 0.1.1
-  status: validated
-  source: authored-in-Tagomas/My-skills
-  maintainer: Tagomas
-  last_reviewed: 2026-12-08
+  version: "0.1.2"
+  status: "validated"
+  source: "authored-in-Tagomas/My-skills"
+  maintainer: "Tagomas"
+  last_reviewed: "2026-12-08"
 ---
 
 # Chinese Ink Landscape Design
@@ -85,6 +85,6 @@ Return these fields in order:
 - Format: [Agent Skills specification](https://agentskills.io/specification).
 - Visual reference notes: Smithsonian National Museum of Asian Art records describe, for example, foreground brushwork contrasted with diffuse layered washes in the Li-Guo tradition, and blank water/atmosphere used as visual space in specific works. These are examples, not universal rules: [Clearing autumn skies](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1916.538/) and [Seeking a line of poetry by a spring stream](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1989.3/).
 - License: no repository-wide license is declared; no reuse license is granted by this file. Do not reuse reference images without checking their rights.
-- Version: 0.1.1. The scene-brief output contract was clarified after an application review; increment for material changes to the visual handoff contract.
+- Version: 0.1.2. The scene-brief output contract was clarified after an application review; increment for material changes to the visual handoff contract.
 - Maintainer: Tagomas. Reviewed: 2026-12-08.
 - Dependencies: none. Sources support example descriptions; they do not validate artistic quality.
