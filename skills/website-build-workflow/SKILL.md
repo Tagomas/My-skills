@@ -1,9 +1,9 @@
 ---
 name: website-build-workflow
-description: Use when a website request spans discovery, visual direction, technical choices, implementation, browser review, or multiple specialist Skills, and the work needs explicit handoffs, evidence, and human approval gates.
+description: Coordinates website stages and specialist Skill handoffs. Use when a website request spans discovery, visual direction, technical choices, implementation, browser review, or approval-sensitive decisions that need explicit evidence and user approval.
 metadata:
   version: "0.1.0"
-  status: "draft"
+  status: "validated"
   source: "authored-in-Tagomas/My-skills"
   maintainer: "Tagomas"
   last_reviewed: "2026-12-08"
@@ -94,5 +94,5 @@ For a single bounded task, use its relevant specialist Skill directly. Do not lo
 
 ## Validation record
 
-- Status: Draft. A no-guidance baseline for the acceptance scenario has been recorded; the guided case and second-pass quality review are pending.
+- Status: Validated for guided planning and handoff guidance only. A no-guidance baseline and guided case used the same eight-stage ink-landscape website scenario. The guided handoff produced all eight stage records, bounded Skill owners, explicit evidence and approval states, and accurate blocked/unverified distinctions; manual comparison confirmed alignment with the repository WORKFLOW.md and MotionSites conflict boundary.
 - No website implementation, browser run, dependency installation, or project runtime check was performed.
