@@ -3,7 +3,7 @@ name: visual-asset-pipeline
 description: Use when a project needs visual assets prepared, organized, documented, or handed off for responsive pages, layered scenes, or animation.
 metadata:
   version: 0.1.0
-  status: draft
+  status: partially-validated
   source: authored-in-Tagomas/My-skills
   maintainer: Tagomas
   last_reviewed: 2026-12-08
@@ -98,6 +98,10 @@ Projects may use JSON or another structured sidecar when required; keep the same
 - Existing [MengTo Ink](../mengto-ink/README.md) techniques consume prepared artwork for reveal/interaction. They do not replace asset provenance, responsive crop, or layered delivery work.
 - Three.js/GLSL/GSAP Skills specify runtime consumption; this Skill records the inputs and outputs they require.
 - Playwright Visual QA verifies the final rendered result in a browser; this Skill checks the asset package before integration.
+
+## Validation record
+
+- 2026-12-08: planning acceptance scenario exercised in a guided review. Stable layer IDs, a manifest draft, explicit unknowns, provenance fields, and an Unverified validation matrix passed. No actual source assets, target renderer/viewports, displacement bounds, or rights documents were supplied; export, alpha, browser, crop, and rights checks remain Unverified.
 
 ## Sources and maintenance
 
