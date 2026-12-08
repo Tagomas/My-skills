@@ -1,0 +1,119 @@
+# Skill catalog and maintenance rules
+
+This file is the repository index and quality contract. It distinguishes portable Agent Skills, local reference guides, and external tools. For staged project work, see [WORKFLOW.md](WORKFLOW.md).
+
+## Current inventory
+
+The repository currently contains 35 `SKILL.md` files, based on the read-only tree audit on 2026-12-08.
+
+### Design and visual guidance
+
+- [Taste](skills/taste-skill/SKILL.md) — upstream design taste guidance.
+- [Frontend Design](skills/frontend-design/SKILL.md) — frontend page design.
+- [UI UX Pro Max](skills/ui-ux-pro-max/SKILL.md) — upstream instruction file; referenced dataset/scripts are not included (see its [scope note](skills/ui-ux-pro-max/UPSTREAM.md)).
+- [Impeccable](skills/impeccable/SKILL.md) — upstream UI refinement guidance.
+- [Penpot](skills/penpot/SKILL.md) — project-authored tool workflow.
+- [shadcn/ui](skills/shadcn-ui/SKILL.md) — upstream content with a scope note.
+- [Tailwind CSS](skills/tailwind-css/SKILL.md), [Radix UI](skills/radix-ui/SKILL.md), [Lucide](skills/lucide/SKILL.md), [Magic UI](skills/magic-ui/SKILL.md) — library/tool references; see the corresponding upstream notes where present.
+
+### Motion and interaction
+
+- [GSAP Core](skills/gsap-core/SKILL.md) — GSAP fundamentals.
+- [Motion](skills/motion/SKILL.md) — Motion library reference.
+- [MotionSites Web Builder](skills/motionsites-web-builder/SKILL.md) — existing website workflow.
+- [MengTo Ink](skills/mengto-ink/README.md) — four focused techniques: [landscape reveal](skills/mengto-ink/animate-ink-landscapes/SKILL.md), [ink on scroll](skills/mengto-ink/paint-ink-on-scroll/SKILL.md), [hover reveal](skills/mengto-ink/reveal-ink-on-hover/SKILL.md), [photo-grid ripples](skills/mengto-ink/create-photo-grid-ripples/SKILL.md).
+- [Emil Kowalski collection](skills/emil-kowalski/README.md) — its directory currently enumerates 13 Skills: `animate-expo`, `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `ask-sonner`, `emil-design-eng`, `find-animation-opportunities`, `improve-animations`, `pick-ui-library`, `prototype`, `review-animations`, and `write-swift`. The root README's older count says 12; that existing text is preserved pending a separately approved correction.
+
+### Components, visualization, and browser tools
+
+- [dnd kit](skills/dnd-kit/SKILL.md), [Floating UI](skills/floating-ui/SKILL.md), [Recharts](skills/recharts/SKILL.md), [Storybook](skills/storybook/SKILL.md), and [Playwright CLI](skills/playwright-cli/SKILL.md).
+
+The repository README retains the existing provenance and license notes. A library guide is not automatically an Agent Skill for that library; check each source and scope note before reuse. This inventory records files, not whether every Skill has passed the new acceptance process.
+
+## Approved capability roadmap
+
+These are planned entries from the approved architecture; they are not yet present or callable:
+
+| Batch | Planned entry | Exclusive responsibility |
+|---|---|---|
+| 2 | `art-direction` | Make and maintain the single visual decision system for a project |
+| 2 | `chinese-ink-landscape-design` | Translate Chinese ink landscape language into composition and scene art direction |
+| 2 | `visual-asset-pipeline` | Produce, name, validate, and track visual assets and provenance |
+| 3 | `threejs-scene-engineering` | Spatial scene graph, camera, depth, renderer, lifecycle, adaptive quality |
+| 3 | `webgl-glsl-shader` | GPU materials, shader effects, and shader-specific performance constraints |
+| 3 | `gsap-cinematic-motion` | Execute animation timelines and camera motion using GSAP |
+| 3 | `scroll-driven-storytelling` | Define narrative beats and map scroll progress to scene stages |
+| 4 | `playwright-visual-qa` | Verify pages and motion in real browsers with visual and performance evidence |
+| 4 | `website-build-workflow` | Orchestrate project stages, select a lead Skill, and enforce approval gates |
+
+### Responsibility boundaries
+
+- Art Direction owns the project's visual decisions; Chinese Ink Landscape Design contributes the domain-specific ink language within that direction.
+- Scroll-driven Storytelling owns narrative structure and stage mapping; GSAP Cinematic Motion owns the animation implementation.
+- Three.js Scene Engineering owns scene graph, camera, depth, rendering, and lifecycle; WebGL / GLSL owns shader/material implementation.
+- Visual Asset Pipeline owns asset preparation and provenance, not scene behavior.
+- Playwright Visual QA owns browser evidence and measurement procedure, not implementation.
+- Website Build Workflow chooses and sequences the above; it does not replace their technical guidance.
+
+## Portable Skill contract
+
+Every new authored Skill MUST follow the open [Agent Skills specification](https://agentskills.io/specification): a dedicated folder, a `SKILL.md`, valid YAML frontmatter with standard `name` and `description`, and portable Markdown instructions. Keep vendor-specific invocation and configuration outside the Skill.
+
+### Required Skill sections
+
+Every new Skill must explicitly provide:
+
+1. **Purpose and boundaries** — what it owns and what it does not own.
+2. **Use when** — observable triggers and cases where it should not be selected.
+3. **Inputs and outputs** — required context and concrete artifacts or decisions.
+4. **Procedure** — ordered steps with decision points.
+5. **Technical requirements and limits** — constraints, compatibility, safety, accessibility, and performance where relevant.
+6. **Example or acceptance case** — at least one realistic task and an observable success criterion.
+7. **Relationships** — existing Skills to reuse, handoffs, and non-overlap boundaries.
+8. **Sources and maintenance** — official source links where applicable, origin, applicable license, reviewed date, version, and maintainer.
+
+### Skill acceptance checklist
+
+A Skill is **validated** only after every applicable item is checked and its evidence is recorded:
+
+- [ ] Directory slug matches frontmatter `name`; frontmatter parses and meets the Agent Skills specification.
+- [ ] Trigger is concrete; purpose and non-goals distinguish it from existing and planned Skills.
+- [ ] Inputs, outputs, steps, limits, and handoffs are actionable.
+- [ ] At least one realistic case is executed as a guided review/application exercise; record expected versus observed result. A prose example alone is not an execution check.
+- [ ] API-sensitive claims cite official documentation with version/date and are labeled Verified, Recommendation, or Unverified.
+- [ ] Dependencies, external tools, scripts, and assets are listed and marked included, external, optional, or missing.
+- [ ] Provenance and license are clear; upstream material has not been silently rewritten.
+- [ ] A second-pass content review checks ambiguity, unsupported claims, accessibility/performance omissions, and responsibility overlap.
+- [ ] Validation status and evidence are recorded in the catalog or a linked validation record.
+
+If a case cannot be executed because a tool, asset, or environment is unavailable, mark the Skill **draft** or **partially validated**, name the blocker, and do not claim full validation.
+
+## Shared metadata and version policy
+
+For new authored Skills, use the Agent Skills standard fields first and put portable metadata in optional standard-compatible `metadata` fields, for example:
+
+```yaml
+---
+name: threejs-scene-engineering
+description: Use when a web project needs a Three.js scene graph, spatial camera, or renderer lifecycle plan.
+license: See LICENSE in this directory.
+compatibility: Requires access to the target project's Three.js version and browser runtime for implementation verification.
+metadata:
+  version: 0.1.0
+  status: draft
+  source: authored-in-Tagomas/My-skills
+  last_reviewed: 2026-12-08
+---
+```
+
+Use semantic versioning per authored Skill: `0.y.z` while pre-1.0; `1.0.0` when its contract is stable; increment patch for clarifications, minor for backward-compatible capability, and major for breaking trigger/output/behavior changes. Update the Skill version and root changelog together. Do not edit copied upstream Skill metadata to impose this policy; preserve upstream version/provenance and record a local review separately.
+
+The collection itself is versioned by Git history and a root changelog. A Git tag or GitHub Release is a release marker, not proof that Skills passed validation. Do not create release tags unless the maintainer explicitly requests a release. Existing Skills remain **unassessed** under this checklist until separately reviewed; file presence is not validation.
+
+## Claim status vocabulary
+
+- **Verified:** source reviewed and, when the claim depends on runtime behavior, exercised in the stated environment.
+- **Recommendation:** reasoned design guidance, not a source guarantee or runtime result.
+- **Unverified:** proposed, source-ambiguous, or not exercised in the required environment.
+
+Use precise status: “verified against docs” is distinct from “runtime verified.” Record source links and review date near version-sensitive guidance.
