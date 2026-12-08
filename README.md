@@ -59,3 +59,8 @@ The new capability roadmap is delivered in approved batches. Planned Skills are 
 - [Visual Asset Pipeline](skills/visual-asset-pipeline/SKILL.md) — assets, manifest, provenance, and validation; partially validated for planning. Asset exports and runtime checks remain unverified without project assets and a target runtime.
 
 See [the catalog](CATALOG.md) for acceptance evidence and scope, [the workflow](WORKFLOW.md) for stage gates, and [the changelog](CHANGELOG.md) for this batch's record.
+
+
+## Batch 3: scene engineering
+
+- [Three.js Scene Engineering](skills/threejs-scene-engineering/SKILL.md) — scene graph, spatial camera, depth, renderer lifecycle, and adaptive quality; validated for guided planning/review only. Runtime, browser, and device performance remain unverified.
