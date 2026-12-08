@@ -40,7 +40,7 @@ This log records approved changes to the capability center. Existing upstream Sk
 
 - Added WebGL / GLSL Shader 0.1.0 and passed a guided shader-planning case after tightening precision checks. Catalog status is validated for planning/review only.
 - Khronos, Three.js, and MDN documentation was reviewed on 2026-12-08; this is documentation verification, not target-project compilation or runtime verification.
-- No shader implementation, compile, browser rendering, GPU profile, or dependency installation was performed. Other Batch 3 Skills remain pending.
+- No shader implementation, compile, browser rendering, GPU profile, or dependency installation was performed. The other Batch 3 Skills were validated separately.
 
 
 - Added GSAP Cinematic Motion 0.1.0 and passed a guided five-beat planning case; catalog status is validated for planning/review only.
