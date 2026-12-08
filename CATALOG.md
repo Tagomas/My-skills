@@ -4,7 +4,7 @@ This file is the repository index and quality contract. It distinguishes portabl
 
 ## Current inventory
 
-The repository currently contains 42 `SKILL.md` files, based on the tree audit and four Batch 3 additions on 2026-12-08.
+The repository currently contains 43 `SKILL.md` files, based on the tree audit and the first Batch 4 addition on 2026-12-08.
 
 ### Design and visual guidance
 
@@ -40,6 +40,10 @@ The repository currently contains 42 `SKILL.md` files, based on the tree audit a
 
 - [Visual Asset Pipeline](skills/visual-asset-pipeline/SKILL.md) — visual asset manifest, crops, provenance, and validation handoff; **partially validated 0.1.1** with a planning-only case. Actual exports, browser decoding, and rights checks remain unverified because no assets or target runtime were supplied.
 
+### Browser QA
+
+- [Playwright Visual QA](skills/playwright-visual-qa/SKILL.md) — reproducible visual comparisons, interaction checks, traces, accessibility smoke checks, and evidence-based reporting; **validated 0.1.0** for guided planning/review only. No browser or project was tested.
+
 ### Components, visualization, and browser tools
 
 - [dnd kit](skills/dnd-kit/SKILL.md), [Floating UI](skills/floating-ui/SKILL.md), [Recharts](skills/recharts/SKILL.md), [Storybook](skills/storybook/SKILL.md), and [Playwright CLI](skills/playwright-cli/SKILL.md).
@@ -48,11 +52,10 @@ The repository README retains the existing provenance and license notes. A libra
 
 ## Approved capability roadmap
 
-The first three approved entries are delivered in Batch 2. All four Batch 3 Skills are delivered and validated for guided planning/review only. Batch 4 remains planned and its entries are not yet present or callable:
+The first three approved entries are delivered in Batch 2. All four Batch 3 Skills are delivered and validated for guided planning/review only. Playwright Visual QA is delivered in Batch 4 and validated for guided planning/review only; Website Build Workflow remains planned and is not yet present or callable:
 
 | Batch | Planned entry | Exclusive responsibility |
 |---|---|---|
-| 4 | `playwright-visual-qa` | Verify pages and motion in real browsers with visual and performance evidence |
 | 4 | `website-build-workflow` | Orchestrate project stages, select a lead Skill, and enforce approval gates |
 
 ### Responsibility boundaries
@@ -86,6 +89,14 @@ Validation used a fresh-context no-guidance baseline followed by the same guided
 | WebGL / GLSL Shader 0.1.0 | Expected one effect per surface, target backend/version, UV/mask/texture and alpha inputs, uniforms with units/owners, compatible syntax/precision, compile/context-loss/fallback checks, and measured-device limits. The guided mist/lake plan included these after precision review; missing project versions/devices stayed Open. | **Validated** for guided planning/review only. Neither shader was compiled, rendered, or GPU-profiled; actual output and compatibility remain Unverified. |
 | GSAP Cinematic Motion 0.1.0 | Expected approved stage inputs, one reversible ScrollTrigger-driven timeline, a normalized 0–1 camera-progress handoff, a single actual-camera pose owner, shared click/scroll progress, reduced-motion and responsive branches, async layout refresh, scoped cleanup, and browser checks. The guided five-beat case included these and left absent stage names as placeholders. | **Validated** for guided planning/review only. No target GSAP release, browser behavior, accessibility, or motion feel was runtime-tested; those remain Unverified. |
 | Scroll-driven Storytelling 0.1.0 | Expected meaningful stage IDs/purposes, layout-derived placeholder progress, reversible state, directly reachable content, a shared click/native-scroll destination, reduced-motion/no-script paths, input accessibility, and narrow handoffs to GSAP and Three.js. The guided case kept stage labels/order and final boundaries Open until owner approval. | **Validated** for guided planning/review only. No visitor study, browser/runtime or accessibility test was performed; final stages/boundaries remain Open and runtime behavior Unverified. |
+
+## Batch 4 validation record — in progress
+
+Validation uses a fresh-context no-guidance baseline followed by a guided application case. Results assess QA planning/reporting guidance; they do not claim a website or browser was tested.
+
+| Skill | Expected vs observed | Result and limit |
+|---|---|---|
+| Playwright Visual QA 0.1.0 | Expected a reproducible candidate/build and browser matrix, named visual states, reviewed screenshot baseline, interaction and reduced-motion cases, evidence/privacy handling, trace/error collection, honest performance measures, and explicit pass/fail/blocked/unrun reporting. The guided ink-garden plan covered those cases and left target browsers, thresholds, approved baselines, and actual-device access Open. | **Validated** for guided QA-planning/review only. No Playwright browser, website, screenshot, accessibility audit, or performance measurement was run; runtime results remain Unverified. |
 
 ## Portable Skill contract
 
