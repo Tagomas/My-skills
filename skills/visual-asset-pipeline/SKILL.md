@@ -2,11 +2,11 @@
 name: visual-asset-pipeline
 description: Use when a project needs visual assets prepared, organized, documented, or handed off for responsive pages, layered scenes, or animation.
 metadata:
-  version: 0.1.0
-  status: partially-validated
-  source: authored-in-Tagomas/My-skills
-  maintainer: Tagomas
-  last_reviewed: 2026-12-08
+  version: "0.1.1"
+  status: "partially-validated"
+  source: "authored-in-Tagomas/My-skills"
+  maintainer: "Tagomas"
+  last_reviewed: "2026-12-08"
 ---
 
 # Visual Asset Pipeline
@@ -109,6 +109,6 @@ Projects may use JSON or another structured sidecar when required; keep the same
 - Format: [Agent Skills specification](https://agentskills.io/specification).
 - Asset rights: use the exact source/provider license or permission record; museum collection records may state item-specific rights, such as [Smithsonian collection terms](https://asia.si.edu/research/research-resources/image-services-and-permissions/). Check the specific item; do not generalize a collection's rights.
 - License: no repository-wide license is declared; no reuse license is granted by this file.
-- Version: 0.1.0. Increment for material changes to manifest or handoff fields.
+- Version: 0.1.1. Increment for material changes to manifest or handoff fields.
 - Maintainer: Tagomas. Reviewed: 2026-12-08.
 - Dependencies: none bundled. Image editors/converters and browser runtimes are external and must be recorded per project.
