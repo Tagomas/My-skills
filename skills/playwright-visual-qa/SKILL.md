@@ -3,7 +3,7 @@ name: playwright-visual-qa
 description: Use when a website needs reproducible Playwright visual acceptance, responsive and interaction checks, screenshot comparisons, browser evidence, or a scoped motion and accessibility smoke test.
 metadata:
   version: "0.1.0"
-  status: "draft"
+  status: "validated"
   source: "authored-in-Tagomas/My-skills"
   maintainer: "Tagomas"
   last_reviewed: "2026-12-08"
@@ -107,6 +107,12 @@ These are documentation checks only. No test suite, browser, project, or visual 
 - The report separates passed, failed, blocked, and unrun checks, and includes actual screenshot evidence plus human review.
 - No cross-browser, real-device, performance, or visual-acceptance claim exceeds the environments and evidence actually used.
 
+## Validation record
+
+A no-guidance baseline covered screenshots, interaction, reduced motion, console/network errors, and performance observations, but left the browser/device matrix, reproducible state, approved screenshot baseline, explicit outcomes, defect severity, and evidence limits underspecified. Applying this guide to the same ink-landscape site produced named cases for initial view, forward/reverse journey, keyboard/touch entry, reduced motion, photo timeline layouts, authorized password outcomes, contact flow, resource errors, and performance observation. It kept target browsers, real-device availability, approved baselines, and pass thresholds Open until supplied; it also separated emulation from hardware, used traces/screenshots as evidence, redacted credentials and personal data, and prohibited GPU inference from FPS.
+
+**Result:** Pass for guided QA-planning/review. No browser was launched, no project was tested, and no screenshot or performance metric was collected; actual browser, accessibility, visual, and performance results remain Unverified.
+
 ## Relationships and handoffs
 
 - **Website Build Workflow** (planned separately) chooses the QA stage, approval gate, and who reviews results; this Skill defines the QA procedure and report.
@@ -122,4 +128,4 @@ These are documentation checks only. No test suite, browser, project, or visual 
 - **Scripts/assets/network:** no test code, browser binaries, screenshots, or helper scripts are included. Official documentation requires network access when consulted.
 - **Origin and license:** Original guidance authored for Tagomas/My-skills; no upstream prose or code copied. The repository has no declared license for this file; no reuse license is granted by this file.
 - **Official sources reviewed 2026-12-08:** [Playwright screenshots](https://playwright.dev/docs/screenshots), [Playwright visual comparisons](https://playwright.dev/docs/test-snapshots), [Playwright emulation](https://playwright.dev/docs/emulation), [Playwright Trace Viewer](https://playwright.dev/docs/trace-viewer), [Playwright locators and role locators](https://playwright.dev/docs/locators), [Playwright assertions](https://playwright.dev/docs/test-assertions).
-- **Version:** 0.1.0. **Status:** draft pending guided-case and second-pass validation. **Maintainer:** Tagomas.
+- **Version:** 0.1.0. **Status:** validated for guided QA-planning/review only; no browser or project was runtime-tested. **Maintainer:** Tagomas.
