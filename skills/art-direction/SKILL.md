@@ -84,6 +84,6 @@ Do not omit fields because information is missing; mark the field Open or Propos
 - Source: authored in Tagomas/My-skills; no upstream text copied.
 - Format: [Agent Skills specification](https://agentskills.io/specification).
 - License: no repository-wide license is declared; no reuse license is granted by this file.
-- Version: 0.1.1. The output contract and scenario precedence were clarified after scenario reviews; increment the minor number for backward-compatible decision-process changes and major version for breaking output/authority changes.
+- Version: 0.1.3. The output contract and scenario precedence were clarified after scenario reviews; increment the minor number for backward-compatible decision-process changes and major version for breaking output/authority changes.
 - Maintainer: Tagomas. Reviewed: 2026-12-08.
 - Dependencies: none. Browser validation is required for a website implementation, but no browser package is bundled or installed by this Skill.
