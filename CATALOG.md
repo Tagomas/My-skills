@@ -4,7 +4,7 @@ This file is the repository index and quality contract. It distinguishes portabl
 
 ## Current inventory
 
-The repository currently contains 39 `SKILL.md` files, based on the tree audit and the first Batch 3 addition on 2026-12-08.
+The repository currently contains 40 `SKILL.md` files, based on the tree audit and two Batch 3 additions on 2026-12-08.
 
 ### Design and visual guidance
 
@@ -28,6 +28,7 @@ The repository currently contains 39 `SKILL.md` files, based on the tree audit a
 
 ### Scene engineering and rendering
 
+- [WebGL / GLSL Shader](skills/webgl-glsl-shader/SKILL.md) — custom GPU materials/effects, shader interfaces, precision, compatibility, and GPU cost; **validated 0.1.0** for guided planning/review only. No shader compilation or profiling was run.
 - [Three.js Scene Engineering](skills/threejs-scene-engineering/SKILL.md) — scene graph, spatial camera, depth, renderer lifecycle, visibility, and adaptive quality; **validated 0.1.0** for guided planning/review only. No project runtime or device performance test was run.
 
 ### Asset production
@@ -46,7 +47,6 @@ The first three approved entries are delivered in Batch 2. Three.js Scene Engine
 
 | Batch | Planned entry | Exclusive responsibility |
 |---|---|---|
-| 3 | `webgl-glsl-shader` | GPU materials, shader effects, and shader-specific performance constraints |
 | 3 | `gsap-cinematic-motion` | Execute animation timelines and camera motion using GSAP |
 | 3 | `scroll-driven-storytelling` | Define narrative beats and map scroll progress to scene stages |
 | 4 | `playwright-visual-qa` | Verify pages and motion in real browsers with visual and performance evidence |
@@ -79,6 +79,7 @@ Validation used a fresh-context no-guidance baseline followed by the same guided
 
 | Skill | Expected vs observed | Result and limit |
 |---|---|---|
+| WebGL / GLSL Shader 0.1.0 | Expected one effect per surface, target backend/version, UV/mask/texture and alpha inputs, uniforms with units/owners, compatible syntax/precision, compile/context-loss/fallback checks, and measured-device limits. The guided mist/lake plan included these after precision review; missing project versions/devices stayed Open. | **Validated** for guided planning/review only. Neither shader was compiled, rendered, or GPU-profiled; actual output and compatibility remain Unverified. |
 | Three.js Scene Engineering 0.1.0 | Expected named spatial layers, real camera travel rather than image scaling, parallax/occlusion/reveal checks, separate camera and ambient owners, one time/render lifecycle, resource ownership, visibility/recovery, reduced-motion, context loss, mobile fallback, and measured-device performance criteria. The guided plan included these; missing devices and thresholds stayed Open. | **Validated** for guided planning/review only. No project code, browser, device, or GPU performance was tested; project-version API compatibility and runtime behavior remain Unverified. |
 
 ## Portable Skill contract
