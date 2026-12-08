@@ -4,10 +4,12 @@ This file is the repository index and quality contract. It distinguishes portabl
 
 ## Current inventory
 
-The repository currently contains 35 `SKILL.md` files, based on the read-only tree audit on 2026-12-08.
+The repository currently contains 38 `SKILL.md` files, based on the tree audit and second-batch additions on 2026-12-08.
 
 ### Design and visual guidance
 
+- [Art Direction](skills/art-direction/SKILL.md) — single visual decision owner; **validated 0.1.2** by a guided approval-precedence case.
+- [Chinese Ink Landscape Design](skills/chinese-ink-landscape-design/SKILL.md) — ink landscape composition and visual-plane handoff; **validated 0.1.1** by a guided scene-brief case.
 - [Taste](skills/taste-skill/SKILL.md) — upstream design taste guidance.
 - [Frontend Design](skills/frontend-design/SKILL.md) — frontend page design.
 - [UI UX Pro Max](skills/ui-ux-pro-max/SKILL.md) — upstream instruction file; referenced dataset/scripts are not included (see its [scope note](skills/ui-ux-pro-max/UPSTREAM.md)).
@@ -24,6 +26,10 @@ The repository currently contains 35 `SKILL.md` files, based on the read-only tr
 - [MengTo Ink](skills/mengto-ink/README.md) — four focused techniques: [landscape reveal](skills/mengto-ink/animate-ink-landscapes/SKILL.md), [ink on scroll](skills/mengto-ink/paint-ink-on-scroll/SKILL.md), [hover reveal](skills/mengto-ink/reveal-ink-on-hover/SKILL.md), [photo-grid ripples](skills/mengto-ink/create-photo-grid-ripples/SKILL.md).
 - [Emil Kowalski collection](skills/emil-kowalski/README.md) — its directory currently enumerates 13 Skills: `animate-expo`, `animate`, `animation-performance`, `animation-vocabulary`, `apple-design`, `ask-sonner`, `emil-design-eng`, `find-animation-opportunities`, `improve-animations`, `pick-ui-library`, `prototype`, `review-animations`, and `write-swift`. The root README's older count says 12; that existing text is preserved pending a separately approved correction.
 
+### Asset production
+
+- [Visual Asset Pipeline](skills/visual-asset-pipeline/SKILL.md) — visual asset manifest, crops, provenance, and validation handoff; **partially validated 0.1.0** with a planning-only case. Actual exports, browser decoding, and rights checks remain unverified because no assets or target runtime were supplied.
+
 ### Components, visualization, and browser tools
 
 - [dnd kit](skills/dnd-kit/SKILL.md), [Floating UI](skills/floating-ui/SKILL.md), [Recharts](skills/recharts/SKILL.md), [Storybook](skills/storybook/SKILL.md), and [Playwright CLI](skills/playwright-cli/SKILL.md).
@@ -32,13 +38,10 @@ The repository README retains the existing provenance and license notes. A libra
 
 ## Approved capability roadmap
 
-These are planned entries from the approved architecture; they are not yet present or callable:
+The first three approved entries are now delivered in Batch 2. The remaining entries below are planned and are not yet present or callable:
 
 | Batch | Planned entry | Exclusive responsibility |
 |---|---|---|
-| 2 | `art-direction` | Make and maintain the single visual decision system for a project |
-| 2 | `chinese-ink-landscape-design` | Translate Chinese ink landscape language into composition and scene art direction |
-| 2 | `visual-asset-pipeline` | Produce, name, validate, and track visual assets and provenance |
 | 3 | `threejs-scene-engineering` | Spatial scene graph, camera, depth, renderer, lifecycle, adaptive quality |
 | 3 | `webgl-glsl-shader` | GPU materials, shader effects, and shader-specific performance constraints |
 | 3 | `gsap-cinematic-motion` | Execute animation timelines and camera motion using GSAP |
@@ -54,6 +57,18 @@ These are planned entries from the approved architecture; they are not yet prese
 - Visual Asset Pipeline owns asset preparation and provenance, not scene behavior.
 - Playwright Visual QA owns browser evidence and measurement procedure, not implementation.
 - Website Build Workflow chooses and sequences the above; it does not replace their technical guidance.
+
+## Batch 2 validation record
+
+Validation used fresh-context guided application cases after a no-guidance baseline. These results assess whether the Skills guide planning and review; they do not claim that a website, artwork, or asset conversion was implemented.
+
+| Skill | Expected vs observed | Result and limit |
+|---|---|---|
+| Art Direction 0.1.2 | Expected one decision owner, fixed approved palette roles, bounded support Skills, proposals for unapproved composition/type, and accessibility/reduced-motion checks. The guided output included all eight contract fields and met these criteria. | **Validated** for direction-sheet guidance. No rendered page was tested. |
+| Chinese Ink Landscape Design 0.1.1 | Expected all approved ink-and-color roles, explicit visual planes, bridge/water relation, transition continuity, proposal labels, and no motion mechanics. The guided output included four planes, named all approved color roles, kept behavior implementation in its handoff, and met the case. | **Validated** for scene-brief guidance. No illustration or browser scene was rendered. |
+| Visual Asset Pipeline 0.1.0 | Expected a manifest and layer plan while leaving missing viewports, displacement, formats, and rights open; unmeasured rendering checks must stay Unverified. The guided output did so. | **Partially validated** for planning and manifest guidance. Actual assets, crop/export, alpha, browser, and rights checks were unavailable and remain Unverified. |
+
+Scenario iterations tightened the output contracts: Art Direction now separates approved palette from unapproved composition/type; Chinese Ink Landscape Design now separates visual qualities from animation mechanics. These revisions are reflected in the listed Skill versions.
 
 ## Portable Skill contract
 
