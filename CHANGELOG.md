@@ -26,3 +26,6 @@ This log records approved changes to the capability center. Existing upstream Sk
 
 
 - Follow-up validation aligned new Skill metadata values with the open specification's string-valued metadata map; patch versions were incremented.
+
+
+- Corrected the Art Direction maintenance line to match its existing frontmatter version 0.1.3; no Skill version was changed.
