@@ -15,3 +15,11 @@ This log records approved changes to the capability center. Existing upstream Sk
 - Read-only inventory was checked against the repository tree on 2026-12-08.
 - GitHub repository currently uses the `main` branch. Tags and Releases were not verified by the available repository tools.
 - This entry records policy files; it does not claim that any planned Skill, website implementation, animation, or browser test has been delivered.
+
+
+### Batch 2 — visual capabilities
+
+- Added portable Art Direction, Chinese Ink Landscape Design, and Visual Asset Pipeline Skills; existing upstream Skills were not changed.
+- Added acceptance exercises, output contracts, and responsibility boundaries; updated the catalog with validation evidence and statuses.
+- Art Direction 0.1.2 and Chinese Ink Landscape Design 0.1.1 passed guided scenario review. Visual Asset Pipeline 0.1.0 is partially validated for planning; no source assets, target render runtime, or rights records were available to verify production exports.
+- No website code or dependencies were changed.
