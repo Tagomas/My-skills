@@ -51,3 +51,10 @@ This log records approved changes to the capability center. Existing upstream Sk
 - Added Scroll-driven Storytelling 0.1.0 and passed a guided five-stage planning case; catalog status is validated for planning/review only. Candidate stage titles and layout boundaries remain Open pending owner/content approval.
 - W3C and MDN motion-accessibility guidance was reviewed on 2026-12-08; this is not a browser accessibility audit or a conformance claim.
 - No visitor study, project code, browser test, or dependency installation was performed. Batch 3's four Skills are now individually authored and self-checked; Batch 4 remains unstarted.
+
+
+### Batch 4 — browser QA and workflow (in progress)
+
+- Added Playwright Visual QA 0.1.0 and passed a guided planning case; catalog status is validated for QA planning/review only.
+- Official Playwright documentation was reviewed on 2026-12-08. No Playwright browser, website, screenshot, accessibility audit, or performance measurement was run.
+- Website Build Workflow remains pending this batch's individual construction and self-check. No dependencies were installed and no website project was modified.
