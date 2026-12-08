@@ -29,3 +29,10 @@ This log records approved changes to the capability center. Existing upstream Sk
 
 
 - Corrected the Art Direction maintenance line to match its existing frontmatter version 0.1.3; no Skill version was changed.
+
+
+### Batch 3 — scene engineering (in progress)
+
+- Added Three.js Scene Engineering 0.1.0 and passed a fresh-context baseline/guided planning case; catalog status is validated for planning/review guidance only.
+- Official Three.js and MDN documentation was reviewed on 2026-12-08. This is documentation verification, not runtime/API compatibility verification against a specific project version.
+- No Three.js project implementation, browser/device test, GPU measurement, or dependency installation was performed. Other Batch 3 Skills remain pending.
