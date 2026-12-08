@@ -53,8 +53,9 @@ This log records approved changes to the capability center. Existing upstream Sk
 - No visitor study, project code, browser test, or dependency installation was performed. Batch 3's four Skills are now individually authored and self-checked; Batch 4 remains unstarted.
 
 
-### Batch 4 — browser QA and workflow (in progress)
+### Batch 4 — browser QA and workflow (completed individually)
 
-- Added Playwright Visual QA 0.1.0 and passed a guided planning case; catalog status is validated for QA planning/review only.
-- Official Playwright documentation was reviewed on 2026-12-08. No Playwright browser, website, screenshot, accessibility audit, or performance measurement was run.
-- Website Build Workflow remains pending this batch's individual construction and self-check. No dependencies were installed and no website project was modified.
+- Added Playwright Visual QA 0.1.0 and passed its no-guidance baseline, guided planning case, and self-check; status is validated for QA planning/review only.
+- Added Website Build Workflow 0.1.0 and passed its no-guidance baseline, guided eight-stage handoff case, revision pass, and self-check; status is validated for planning/handoff guidance only.
+- Official Playwright documentation and the open Agent Skills specification were reviewed on 2026-12-08. Repository WORKFLOW.md and the existing MotionSites guide were checked for responsibility and approval alignment.
+- No Playwright browser, website, screenshot, accessibility audit, performance measurement, project implementation, or dependency installation was performed. Website repository files were not modified.
