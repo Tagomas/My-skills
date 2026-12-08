@@ -3,7 +3,7 @@ name: gsap-cinematic-motion
 description: Use when a website needs GSAP timelines for cinematic camera or scene motion, scroll-scrubbed sequences, reversible narrative transitions, or coordinated interaction and motion cleanup.
 metadata:
   version: "0.1.0"
-  status: "draft"
+  status: "validated"
   source: "authored-in-Tagomas/My-skills"
   maintainer: "Tagomas"
   last_reviewed: "2026-12-08"
@@ -100,6 +100,12 @@ These are documentation checks only. No project timeline, scene rig, or browser 
 - Keyboard/touch operation, focus, direct content access, ambient motion continuity, and real-browser checks are included.
 - GSAP/plugin versions and doc-check versus runtime evidence are recorded; no runtime pass is claimed without a browser run.
 
+## Validation record
+
+A no-guidance baseline correctly proposed one labeled timeline, reversible ScrollTrigger progress, native click-to-anchor navigation, independent ambient motion, responsive/reduced-motion behavior, refresh, and scoped cleanup. It left the stage handoff, single camera owner, and some lifecycle details open. Applying this guide to the same five-beat garden journey produced a single ScrollTrigger-driven timeline, explicit stage IDs/boundaries (left as placeholders when not supplied), one normalized 0–1 cameraPathProgress handoff to the scene rig, and no competing tween of camera transforms. It also covered the same anchor for click/tap, matchMedia branches, reduced-motion bypass, async-layout refresh ownership, scoped revert/cleanup, keyboard/touch operation, and browser checks.
+
+**Result:** Pass for guided cinematic-motion planning/review. The guide and case were not executed in a target GSAP version or browser; runtime compatibility, scroll behavior, accessibility, and motion feel remain Unverified.
+
 ## Relationships and handoffs
 
 - **Scroll-driven Storytelling** owns beats and their scroll narrative meaning; this Skill implements those beats in GSAP.
@@ -116,4 +122,4 @@ These are documentation checks only. No project timeline, scene rig, or browser 
 - **Scripts/assets/network:** no code, helper scripts, or assets are included. Official documentation links require network access when consulted.
 - **Origin and license:** Original guidance authored for Tagomas/My-skills; no upstream prose/code copied. The repository has no declared license for this file; no reuse license is granted by this file.
 - **Official sources reviewed 2026-12-08:** [GSAP Timeline](https://gsap.com/docs/v3/GSAP/Timeline/), [ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/), [gsap.matchMedia()](https://gsap.com/docs/v3/GSAP/gsap.matchMedia/), [gsap.context()](https://gsap.com/docs/v3/GSAP/gsap.context/), [GSAP Core](https://github.com/Tagomas/My-skills/blob/main/skills/gsap-core/SKILL.md).
-- **Version:** 0.1.0. **Status:** draft pending guided-case and second-pass validation. **Maintainer:** Tagomas.
+- **Version:** 0.1.0. **Status:** validated for guided planning/review only; no project timeline or browser behavior was runtime-tested. **Maintainer:** Tagomas.
