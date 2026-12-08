@@ -3,7 +3,7 @@ name: art-direction
 description: Use when a project needs one coherent visual decision system, especially when references or specialist Skills suggest conflicting styles.
 metadata:
   version: 0.1.2
-  status: draft
+  status: validated
   source: authored-in-Tagomas/My-skills
   maintainer: Tagomas
   last_reviewed: 2026-12-08
@@ -74,6 +74,10 @@ Do not omit fields because information is missing; mark the field Open or Propos
 - [Chinese Ink Landscape Design](../chinese-ink-landscape-design/SKILL.md) translates the chosen direction into ink-specific visual grammar.
 - [Visual Asset Pipeline](../visual-asset-pipeline/SKILL.md) prepares files and provenance.
 - Implementation Skills own code and runtime behavior.
+
+## Validation record
+
+- 2026-12-08: acceptance scenario exercised in a guided review; all eight output fields, palette precedence, single decision owner, bounded supporting roles, proposal status, motion/accessibility checks passed. This validates the guidance exercise, not a rendered website.
 
 ## Sources and maintenance
 
