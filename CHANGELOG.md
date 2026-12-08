@@ -23,3 +23,6 @@ This log records approved changes to the capability center. Existing upstream Sk
 - Added acceptance exercises, output contracts, and responsibility boundaries; updated the catalog with validation evidence and statuses.
 - Art Direction 0.1.2 and Chinese Ink Landscape Design 0.1.1 passed guided scenario review. Visual Asset Pipeline 0.1.0 is partially validated for planning; no source assets, target render runtime, or rights records were available to verify production exports.
 - No website code or dependencies were changed.
+
+
+- Follow-up validation aligned new Skill metadata values with the open specification's string-valued metadata map; patch versions were incremented.
