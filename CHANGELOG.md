@@ -46,3 +46,8 @@ This log records approved changes to the capability center. Existing upstream Sk
 - Added GSAP Cinematic Motion 0.1.0 and passed a guided five-beat planning case; catalog status is validated for planning/review only.
 - GSAP official Timeline, ScrollTrigger, matchMedia, and context documentation was reviewed on 2026-12-08. Documentation review does not prove runtime compatibility with an unspecified GSAP version.
 - No project timeline, browser test, or dependency installation was performed. Scroll-driven Storytelling remains pending.
+
+
+- Added Scroll-driven Storytelling 0.1.0 and passed a guided five-stage planning case; catalog status is validated for planning/review only. Candidate stage titles and layout boundaries remain Open pending owner/content approval.
+- W3C and MDN motion-accessibility guidance was reviewed on 2026-12-08; this is not a browser accessibility audit or a conformance claim.
+- No visitor study, project code, browser test, or dependency installation was performed. Batch 3's four Skills are now individually authored and self-checked; Batch 4 remains unstarted.
