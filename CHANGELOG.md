@@ -36,3 +36,8 @@ This log records approved changes to the capability center. Existing upstream Sk
 - Added Three.js Scene Engineering 0.1.0 and passed a fresh-context baseline/guided planning case; catalog status is validated for planning/review guidance only.
 - Official Three.js and MDN documentation was reviewed on 2026-12-08. This is documentation verification, not runtime/API compatibility verification against a specific project version.
 - No Three.js project implementation, browser/device test, GPU measurement, or dependency installation was performed. Other Batch 3 Skills remain pending.
+
+
+- Added WebGL / GLSL Shader 0.1.0 and passed a guided shader-planning case after tightening precision checks. Catalog status is validated for planning/review only.
+- Khronos, Three.js, and MDN documentation was reviewed on 2026-12-08; this is documentation verification, not target-project compilation or runtime verification.
+- No shader implementation, compile, browser rendering, GPU profile, or dependency installation was performed. Other Batch 3 Skills remain pending.
