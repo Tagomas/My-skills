@@ -4,7 +4,7 @@ This file is the repository index and quality contract. It distinguishes portabl
 
 ## Current inventory
 
-The repository currently contains 41 `SKILL.md` files, based on the tree audit and three Batch 3 additions on 2026-12-08.
+The repository currently contains 42 `SKILL.md` files, based on the tree audit and four Batch 3 additions on 2026-12-08.
 
 ### Design and visual guidance
 
@@ -30,6 +30,7 @@ The repository currently contains 41 `SKILL.md` files, based on the tree audit a
 
 - [WebGL / GLSL Shader](skills/webgl-glsl-shader/SKILL.md) — custom GPU materials/effects, shader interfaces, precision, compatibility, and GPU cost; **validated 0.1.0** for guided planning/review only. No shader compilation or profiling was run.
 - [GSAP Cinematic Motion](skills/gsap-cinematic-motion/SKILL.md) — ScrollTrigger timelines, camera-progress handoff, reduced motion, refresh, and scoped cleanup; **validated 0.1.0** for guided planning/review only. No project timeline/browser behavior was run.
+- [Scroll-driven Storytelling](skills/scroll-driven-storytelling/SKILL.md) — narrative stage structure, progress mapping, reversible content states, and accessible direct navigation; **validated 0.1.0** for guided planning/review only. Final stage names/layout boundaries and browser behavior remain unverified.
 - [Three.js Scene Engineering](skills/threejs-scene-engineering/SKILL.md) — scene graph, spatial camera, depth, renderer lifecycle, visibility, and adaptive quality; **validated 0.1.0** for guided planning/review only. No project runtime or device performance test was run.
 
 ### Asset production
@@ -44,11 +45,10 @@ The repository README retains the existing provenance and license notes. A libra
 
 ## Approved capability roadmap
 
-The first three approved entries are delivered in Batch 2. Three.js Scene Engineering is delivered in Batch 3 and validated for guided planning/review only. The remaining entries below are planned and are not yet present or callable:
+The first three approved entries are delivered in Batch 2. All four Batch 3 Skills are delivered and validated for guided planning/review only. Batch 4 remains planned and its entries are not yet present or callable:
 
 | Batch | Planned entry | Exclusive responsibility |
 |---|---|---|
-| 3 | `scroll-driven-storytelling` | Define narrative beats and map scroll progress to scene stages |
 | 4 | `playwright-visual-qa` | Verify pages and motion in real browsers with visual and performance evidence |
 | 4 | `website-build-workflow` | Orchestrate project stages, select a lead Skill, and enforce approval gates |
 
@@ -82,6 +82,7 @@ Validation used a fresh-context no-guidance baseline followed by the same guided
 | WebGL / GLSL Shader 0.1.0 | Expected one effect per surface, target backend/version, UV/mask/texture and alpha inputs, uniforms with units/owners, compatible syntax/precision, compile/context-loss/fallback checks, and measured-device limits. The guided mist/lake plan included these after precision review; missing project versions/devices stayed Open. | **Validated** for guided planning/review only. Neither shader was compiled, rendered, or GPU-profiled; actual output and compatibility remain Unverified. |
 | GSAP Cinematic Motion 0.1.0 | Expected approved stage inputs, one reversible ScrollTrigger-driven timeline, a normalized 0–1 camera-progress handoff, a single actual-camera pose owner, shared click/scroll progress, reduced-motion and responsive branches, async layout refresh, scoped cleanup, and browser checks. The guided five-beat case included these and left absent stage names as placeholders. | **Validated** for guided planning/review only. No target GSAP release, browser behavior, accessibility, or motion feel was runtime-tested; those remain Unverified. |
 
+| Scroll-driven Storytelling 0.1.0 | Expected meaningful stage IDs/purposes, layout-derived placeholder progress, reversible state, directly reachable content, a shared click/native-scroll destination, reduced-motion/no-script paths, input accessibility, and narrow handoffs to GSAP and Three.js. The guided case kept stage labels/order and final boundaries Open until owner approval. | **Validated** for guided planning/review only. No visitor study, browser/runtime or accessibility test was performed; final stages/boundaries remain Open and runtime behavior Unverified. |
 ## Portable Skill contract
 
 Every new authored Skill MUST follow the open [Agent Skills specification](https://agentskills.io/specification): a dedicated folder, a `SKILL.md`, valid YAML frontmatter with standard `name` and `description`, and portable Markdown instructions. Keep vendor-specific invocation and configuration outside the Skill.
