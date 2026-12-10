@@ -1,0 +1,23 @@
+name: Initialize seminar cloud projects
+on:
+  push:
+    paths: ['.github/workflows/education-ppt-init.yml']
+permissions:
+  contents: read
+jobs:
+  init:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          git clone --depth 1 https://github.com/hugohe3/ppt-master.git /tmp/ppt-master
+          python3 /tmp/ppt-master/skills/ppt-master/scripts/attribution_guard.py
+          python3 /tmp/ppt-master/skills/ppt-master/scripts/project_manager.py init seminar-one --dir "$GITHUB_WORKSPACE/education-seminar/projects"
+          python3 /tmp/ppt-master/skills/ppt-master/scripts/project_manager.py init seminar-two --dir "$GITHUB_WORKSPACE/education-seminar/projects"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: initialized-seminar-projects
+          path: education-seminar/projects
+          retention-days: 30
