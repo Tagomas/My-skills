@@ -4,7 +4,11 @@ This file is the repository index and quality contract. It distinguishes portabl
 
 ## Current inventory
 
-The repository currently contains 44 `SKILL.md` files, based on the repository tree audit after Batch 4 on 2026-12-08.
+The repository contains 45 `SKILL.md` files as of 2026-12-13.
+
+### Video production
+
+- [MoneyPrinterTurbo Video](skills/moneyprinterturbo-video/SKILL.md) — official upstream Skill 1.3.2 for producing narrated MP4 videos from topics or scripts. Includes the helper. See [setup and scope](skills/moneyprinterturbo-video/UPSTREAM.md) for external requirements. Runtime unverified.
 
 ### Design and visual guidance
 

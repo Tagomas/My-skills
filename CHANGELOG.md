@@ -6,6 +6,8 @@ This log records approved changes to the capability center. Existing upstream Sk
 
 ### Added
 
+- 2026-12-13 — Imported [MoneyPrinterTurbo Video 1.3.2](skills/moneyprinterturbo-video/UPSTREAM.md) with its helper and MIT license. Runtime unverified.
+
 - Repository governance for portable Agent Skills, provenance, evidence labels, dependency declarations, and scoped changes.
 - Eight-stage website design and development workflow with explicit human approval gates.
 - Skill catalog with current inventory, capability roadmap, responsibility boundaries, quality acceptance checklist, and version policy.

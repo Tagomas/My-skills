@@ -75,3 +75,7 @@ See [the catalog](CATALOG.md) for acceptance evidence and scope, [the workflow](
 - [Website Build Workflow](skills/website-build-workflow/SKILL.md) — routes the shared project stages, narrow specialist handoffs, evidence statuses, and approval gates; validated for guided planning/handoff only. No website project or runtime was tested.
 
 Both Skills passed individual guided cases and self-checks. See [the catalog](CATALOG.md) for validation evidence and [the changelog](CHANGELOG.md) for the batch record.
+
+## Video production
+
+- [MoneyPrinterTurbo Video](skills/moneyprinterturbo-video/SKILL.md) — official upstream Skill 1.3.2 for producing narrated MP4 videos from topics or scripts. Includes the helper. See [setup and scope](skills/moneyprinterturbo-video/UPSTREAM.md) for external requirements. Runtime unverified.
